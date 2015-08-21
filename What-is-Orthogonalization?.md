@@ -7,7 +7,7 @@ The problem with medical data is that sometimes we lose or do not have access to
 This is a simple optimization problem in the context of biology. Using a dynamic programming solution of limiting the values in my matrices to allowable values (e.g.  methylation percentage between 0-100) and pushing them to perceived estimated values (methylated values should be <10% or >90% as a site can either be fully or not at all methylated), we come to apprx correct matrices.
 
 # Files Included
-1) The actual program written in C++
-2) Simulated data to test the code on
-3) Figures proving that it works and supplemental data
-4) The paper I wrote regarding the project
+*1) The actual program written in C++
+*2) Simulated data to test the code on
+*3) Figures proving that it works and supplemental data
+*4) The paper I wrote regarding the project
